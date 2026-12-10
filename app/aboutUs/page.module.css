@@ -1,0 +1,44 @@
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.visitBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 36px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+}
+
+.menuLink {
+  flex-shrink: 0;
+  padding: 12px 24px;
+  border-radius: 12px;
+  background-color: #1e293b;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .visitBanner {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 24px;
+  }
+
+  .menuLink {
+    text-align: center;
+  }
+}
